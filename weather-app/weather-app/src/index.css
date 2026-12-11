@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --tip: #fff; --tipText: #0f172a; }
+.dark { --tip: #1e293b; --tipText: #f1f5f9; }
+
+@layer base {
+  body { @apply min-h-screen bg-gradient-to-b from-sky-100 to-slate-50 bg-fixed text-slate-900 antialiased dark:from-slate-900 dark:to-slate-950 dark:text-slate-100; }
+  :focus-visible { @apply outline-none ring-2 ring-sky-500; }
+}
+@layer components {
+  .card { @apply rounded-2xl bg-white/80 p-4 shadow-sm ring-1 ring-black/5 backdrop-blur dark:bg-slate-800/70 dark:ring-white/10; }
+  .btn { @apply inline-flex items-center justify-center gap-1 rounded-xl bg-white/80 px-3 py-2 text-sm font-medium ring-1 ring-black/5 hover:bg-white dark:bg-slate-800/70 dark:ring-white/10 dark:hover:bg-slate-700; }
+  .on { @apply bg-sky-600 text-white ring-sky-600 hover:bg-sky-600 dark:bg-sky-600 dark:hover:bg-sky-600; }
+  .muted { @apply text-slate-500 dark:text-slate-400; }
+}
